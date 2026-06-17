@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scipy
+plotly
+mplfinance
+cufflinks
+seaborn
+ipywidgets
+pyzmq
+requests
