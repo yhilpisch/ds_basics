@@ -16,40 +16,40 @@ The material follows the structure of the *Data Science Basics* class by Dr. Yve
 
 ## Sessions
 
-- `data_science_basics_01/` — Linux shell basics: `ls`, `pwd`, `cd`
-- `data_science_basics_02/` — navigating the file system, reading and writing text files
-- `data_science_basics_03/` — IPython and Python interpreter sessions
-- `data_science_basics_04/` — Python data types and basic operations
-- `data_science_basics_05/` — numerical operations and type conversions
-- `data_science_basics_06/` — defining functions, `screen` terminal manager
-- `data_science_basics_07/` — iterative and recursive algorithms (Fibonacci)
-- `data_science_basics_08/` — NumPy fundamentals: arrays, vectorization
-- `data_science_basics_09/` — NumPy and pandas: reshaping, indexing, DataFrames
-- `data_science_basics_10/` — random numbers, `pickle`, file I/O
-- `data_science_basics_11/` — NumPy performance: large arrays, memory layout
-- `data_science_basics_12/` — first visualizations, random walks
-- `data_science_basics_13/` — financial data with `tpqeod`, pandas operations
-- `data_science_basics_14/` — financial data visualization with Plotly
-- `data_science_basics_15/` — `mplfinance` and `cufflinks` charting packages
-- `data_science_basics_16/` — development tools: `screen`, Vim, IPython configuration
-- `data_science_basics_17/` — real-time tick data client (ZeroMQ sockets)
-- `data_science_basics_18/` — reading and visualizing tick data
-- `data_science_basics_19/` — socket connections and streaming data
-- `data_science_basics_20/` — SQLite3 fundamentals with Python
-- `data_science_basics_21/` — SQLite3 in-depth: queries, schema, Python integration
-- `data_science_basics_22/` — SQLite3: relational tables, joins
-- `data_science_basics_23/` — NumPy with databases, Vim tips
-- `data_science_basics_24/` — Docker, OOP tick data handlers, streaming SMAs
-- `data_science_basics_25/` — `FinancialData` and `Portfolio` classes, Docker workflows
+- `resources/data_science_basics_01/` — Linux shell basics: `ls`, `pwd`, `cd`
+- `resources/data_science_basics_02/` — navigating the file system, reading and writing text files
+- `resources/data_science_basics_03/` — IPython and Python interpreter sessions
+- `resources/data_science_basics_04/` — Python data types and basic operations
+- `resources/data_science_basics_05/` — numerical operations and type conversions
+- `resources/data_science_basics_06/` — defining functions, `screen` terminal manager
+- `resources/data_science_basics_07/` — iterative and recursive algorithms (Fibonacci)
+- `resources/data_science_basics_08/` — NumPy fundamentals: arrays, vectorization
+- `resources/data_science_basics_09/` — NumPy and pandas: reshaping, indexing, DataFrames
+- `resources/data_science_basics_10/` — random numbers, `pickle`, file I/O
+- `resources/data_science_basics_11/` — NumPy performance: large arrays, memory layout
+- `resources/data_science_basics_12/` — first visualizations, random walks
+- `resources/data_science_basics_13/` — financial data with `tpqeod`, pandas operations
+- `resources/data_science_basics_14/` — financial data visualization with Plotly
+- `resources/data_science_basics_15/` — `mplfinance` and `cufflinks` charting packages
+- `resources/data_science_basics_16/` — development tools: `screen`, Vim, IPython configuration
+- `resources/data_science_basics_17/` — real-time tick data client (ZeroMQ sockets)
+- `resources/data_science_basics_18/` — reading and visualizing tick data
+- `resources/data_science_basics_19/` — socket connections and streaming data
+- `resources/data_science_basics_20/` — SQLite3 fundamentals with Python
+- `resources/data_science_basics_21/` — SQLite3 in-depth: queries, schema, Python integration
+- `resources/data_science_basics_22/` — SQLite3: relational tables, joins
+- `resources/data_science_basics_23/` — NumPy with databases, Vim tips
+- `resources/data_science_basics_24/` — Docker, OOP tick data handlers, streaming SMAs
+- `resources/data_science_basics_25/` — `FinancialData` and `Portfolio` classes, Docker workflows
 
 ### Special Sessions
 
-- `data_science_basics_(data_api)/` — EODHD API wrapper (`tpqeod`) tutorial
-- `data_science_basics_special_01/` — EODHD API fundamentals and JSON data
+- `resources/data_science_basics_api/` — EODHD API wrapper (`tpqeod`) tutorial
+- `resources/data_science_basics_special_01/` — EODHD API fundamentals and JSON data
 
 ## Structure
 
-Each sub-folder corresponds to one session and may contain:
+All session folders live under `resources/`. Each sub-folder corresponds to one session and may contain:
 
 - **`.ipynb`** — Jupyter notebooks with code, visualizations, and narrative
 - **`.txt`** — IPython session logs (with and without output)
